@@ -1,1 +1,17 @@
-# assets-market10
+settings.gradle.kts
+build.gradle.kts
+gradle.properties
+gradle/libs.versions.toml
+gradle/wrapper/gradle-wrapper.properties
+gradlew
+gradlew.bat
+app/build.gradle.kts
+app/src/main/AndroidManifest.xml
+app/src/main/res/values/strings.xml
+app/src/main/res/values/themes.xml
+app/src/main/java/com/assetsmarket/app/data/Product.kt
+app/src/main/java/com/assetsmarket/app/data/ProductRepository.kt
+app/src/main/java/com/assetsmarket/app/MarketViewModel.kt
+app/src/main/java/com/assetsmarket/app/ui/theme/Theme.kt
+app/src/main/java/com/assetsmarket/app/MainActivity.kt
+.github/workflows/build-apk.yml
