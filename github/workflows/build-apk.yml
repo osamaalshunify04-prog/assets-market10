@@ -1,0 +1,11 @@
+      - name: Build debug APK
+        env:
+          SUPABASE_URL: ${{ https://jswhdbwwfcuzikumnepm.supabase.co/rest/v1/ }}
+          SUPABASE_ANON_KEY: ${{ sb_publishable_5hvkWPcmkdYUqkv6ueVJrA_19pWNT1M }}
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug \
+            -PSUPABASE_URL="$https://jswhdbwwfcuzikumnepm.supabase.co/rest/v1/" \
+            -PSUPABASE_ANON_KEY="$sb_publishable_5hvkWPcmkdYUqkv6ueVJrA_19pWNT1M" \
+            --stacktrace \
+            --no-daemon
